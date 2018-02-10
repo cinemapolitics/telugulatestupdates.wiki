@@ -1,5 +1,5 @@
 
-# [https://www.cinemapolitics.com/english/tholiprema-movie-review-5160](https://www.cinemapolitics.com/english/tholiprema-movie-review-5160)
+# Tholiprema Movie Review
 ![Tholiprema Movie Review](https://www.cinemapolitics.com/english/tholiprema-movie-review-5160)
 
 
